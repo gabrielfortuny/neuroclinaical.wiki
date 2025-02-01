@@ -2,8 +2,8 @@
 
 ## Table of Contents
 
-- [Getting Started](Getting-Started.md)
-- [Model and Engine](Model-and-Engine.md)
-- [APIs and Controller](APIs-and-Controller.md)
-- [View UI/UX](View-UI-UX.md)
-- [Team Roster](Team-Roster.md)
+- [Getting Started](Getting-Started)
+- [Model and Engine](Model-and-Engine)
+- [APIs and Controller](APIs-and-Controller)
+- [View UI/UX](View-UI-UX)
+- [Team Roster](Team-Roster)
