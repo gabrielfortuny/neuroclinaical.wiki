@@ -1,4 +1,4 @@
-* Christina Sheckler- Leader
+* Christina Sheckler - Leader
 * Daanish Lateef 
 * Cole Morehouse
 * Gabriel Fortuny
