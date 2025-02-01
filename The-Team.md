@@ -1,5 +1,5 @@
-Christina Sheckler- Leader
-Daanish Lateef
+Christina Sheckler- Leader \n
+Daanish Lateef \n
 Cole Morehouse
 Gabriel Fortuny
 Shu Zhang
