@@ -1,3 +1,1 @@
-
-
 [Go Home](Home)
