@@ -1,7 +1,9 @@
-# Direct Dependencies
+# Getting Started
 
-## Front-end Dependencies
+## Direct Dependencies
 
-## Back-end Dependencies
+### Front-end Dependencies
 
-# Build and Run
+### Back-end Dependencies
+
+## Build and Run
