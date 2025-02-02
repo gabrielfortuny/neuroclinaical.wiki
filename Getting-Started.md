@@ -13,7 +13,7 @@ Docx2txt will be used locally to extract images and text from any Docx files rec
 https://pypi.org/project/docx2txt/
 
 ### *PythonKit*
-Allows running of Python Scripts in Swift. This will be for the Frontend.
+Allows running of Python Scripts in Swift.
 
 https://github.com/pvieito/PythonKit
 
