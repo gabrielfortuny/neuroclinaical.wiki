@@ -9,15 +9,12 @@ The application interacts with a backend server hosting a **Large Language Model
 ### **1. Document Upload API**
 - **Endpoint**: `POST /upload`
 - **Description**: Receives a document, extracts plaintext and images, and stores it for future use.
-- **Request:**
 
 ---
 
 ### **2. Summarization API**
 - **Endpoint**: `POST /summarize`
 - **Description**: Takes extracted text and generates a summary with numerical data.
-- **Request:**
-
 
 
 ---
