@@ -32,17 +32,20 @@ https://github.com/pvieito/PythonKit
 The Main Handler is responsible for receiving queries from the Frontend in the form of 2 types of HTTP requests: Search and Analyze. The payload of the HTTP request will contain the file text the user wants to search or analyze, as well as a string indicating Search or Analyse functionality (Sent as a JSON). The main handler will break up the text with a known delimiter in the text and attach an appropriate prompt to each piece of text. It will then call the response handler with the Network info, broken-up text, and queries attached.
 
 ## *Response Handler*
-The application allows users to upload documents from their phone, storing them within the app for future reference. Upon upload, the app extracts plaintext and images from the document and stores them locally before transmitting the extracted content to a server hosting a large language model (LLM). The server processes this data and returns a summarized version of the text along with any numerical data in JSON format. For smaller queries, the application employs rule-based parsing to extract specific information, such as "day 1" to "day 3," ensuring quick and efficient retrieval of structured data. This allows users to get targeted insights without relying solely on full LLM processing.
+The application allows users to upload documents and supplementary materials from their phone, storing them within the app for future reference. Upon upload, the app extracts plaintext and images from the document and stores them locally before transmitting the extracted content to a server hosting a large language model (LLM). The server processes this data and returns a summarized version of the text along with any numerical data in JSON format. For smaller queries, the application employs rule-based parsing to extract specific information, such as "day 1" to "day 3," ensuring quick and efficient retrieval of structured data. This allows users to get targeted insights without relying solely on full LLM processing.
+
+Sample supplementary materials upload
+<img width="506" alt="Screenshot 2025-02-02 at 3 53 28 PM" src="https://github.com/user-attachments/assets/8eeae2a7-41c7-4ccb-8ee2-40f57f42bc81" />
+
 
 The LLM will return a summary of the text in JSON format to show the most relevant clinical details. It will also return a list of all of the seizures in the text, the seizure onset zone per seizure in text, and the drug information per day. It will graph the information to include seizure onset zone from report in graphical format, drug information from report in graphical format, analyze drug onset and offset and put into several day graph.
 
 ## *The LLM*
 Locally accessible endpoint for queries. Receives queries an replies (Black Box).
 
-<img width="506" alt="Screenshot 2025-02-02 at 3 53 28 PM" src="https://github.com/user-attachments/assets/8eeae2a7-41c7-4ccb-8ee2-40f57f42bc81" />
 
 
-## *Example Summary*
+
 
 Scalp EEG:
 
