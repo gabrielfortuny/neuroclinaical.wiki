@@ -25,26 +25,6 @@ The application interacts with a backend server hosting a **Large Language Model
 ### **3. Search API (Refined Summarization)**
 - **Endpoint**: `POST /search`
 - **Description**: Allows a user to submit a question regarding the document, appending it to the LLM query for a refined summary.
-- **Request:**
-  ```json
-  {
-    "documentId": "12345",
-    "query": "What are the main symptoms mentioned?",
-    "originalText": "Full document content..."
-  }
-  ```
-- **Response:**
-  ```json
-  {
-    "refinedSummary": "The document discusses headaches and dizziness...",
-    "references": [
-      {
-        "quote": "The patient reported frequent headaches.",
-        "position": "paragraph 3"
-      }
-    ]
-  }
-  ```
 
 ---
 
