@@ -1,9 +1,3 @@
-### **APIs and Controllers Explanation for the Document Summarization App**
-
-This document outlines the API structure and controller logic for the document summarization app. The app allows users to upload documents, extract text, summarize content using an LLM, and perform refined searches with contextual validation.
-
----
-
 ## **APIs Overview**
 The application interacts with a backend server hosting a **Large Language Model (LLM)** via API calls. The primary APIs include:
 
