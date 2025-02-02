@@ -5,12 +5,12 @@
 
 # **Getting Started:**
 
-# *IronPDF*
+## *IronPDF*
 IronPDF will be used locally to extract images and text from any PDFs received. 
 
 https://ironpdf.com/python/
 
-# *Docx2TXT*
+## *Docx2TXT*
 Docx2txt will be used locally to extract text from any Docx files received.
 
 https://pypi.org/project/docx2txt/
