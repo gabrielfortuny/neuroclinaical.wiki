@@ -4,4 +4,4 @@
 * Gabriel Fortuny
 * Shu Zhang
 * Markian Voronovych
-* Adam Nehme
+* Adam Nehme - Leaderer
