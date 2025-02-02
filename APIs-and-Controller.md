@@ -17,22 +17,7 @@ The application interacts with a backend server hosting a **Large Language Model
 - **Endpoint**: `POST /summarize`
 - **Description**: Takes extracted text and generates a summary with numerical data.
 - **Request:**
-  ```json
-  {
-    "documentId": "12345",
-    "text": "Full document content...",
-    "includeNumbers": true
-  }
-  ```
-- **Response:**
-  ```json
-  {
-    "summary": "This document discusses...",
-    "numericalData": {
-      "count": 5,
-      "values": [3.2, 5.6, 7.1]
-    }
-  }
+
   ```
 
 ---
