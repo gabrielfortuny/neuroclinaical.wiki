@@ -6,14 +6,14 @@ The application interacts with a backend server hosting a **Large Language Model
 
 ---
 
-### **2. API Summary**
+### **1. API Summary**
 - **Endpoint**: `POST /query` with summary = True
 - **Description**: Takes extracted text and generates a summary with numerical data.
 
 
 ---
 
-### **3. API Search**
+### **2. API Search**
 - **Endpoint**: `POST /query` with summary = False
 - **Description**: Allows a user to submit a question regarding the document, appending it to the LLM query for a refined summary.
 
