@@ -18,7 +18,7 @@ The application interacts with a backend server hosting a **Large Language Model
 - **Description**: Takes extracted text and generates a summary with numerical data.
 - **Request:**
 
-  ```
+
 
 ---
 
