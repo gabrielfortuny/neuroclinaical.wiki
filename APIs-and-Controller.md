@@ -10,19 +10,6 @@ The application interacts with a backend server hosting a **Large Language Model
 - **Endpoint**: `POST /upload`
 - **Description**: Receives a document, extracts plaintext and images, and stores it for future use.
 - **Request:**
-  ```json
-  {
-    "file": "base64-encoded-file"
-  }
-  ```
-- **Response:**
-  ```json
-  {
-    "documentId": "12345",
-    "status": "stored",
-    "extractedText": "Full document content..."
-  }
-  ```
 
 ---
 
