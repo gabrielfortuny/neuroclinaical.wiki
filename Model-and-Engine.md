@@ -24,6 +24,7 @@ Locally accessible endpoint for queries. Receives queries an replies (Black Box)
 
 
 
+Example Summary:
 
 Scalp EEG:
 
