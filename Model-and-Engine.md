@@ -38,3 +38,20 @@ The LLM will return a summary of the text in JSON format to show the most releva
 
 ## *The LLM*
 Locally accessible endpoint for queries. Receives queries an replies (Black Box).
+
+
+
+## *Example Summary*
+
+Scalp EEG:
+
+Occasional left temporal slowing, indicative of underlying focal neuronal dysfunction.
+Occasional left anterior temporal sharp waves, maximal at F7/T3.
+F7/T3 sharp waves on the scalp EEG corresponded to broad discharges involving LAM1/2, LAH1/2, LMH1/2, LPH1/2, with likely lead-in at LAH1/2 and spread to LAI.
+Intracranial EEG:
+
+Frequent spikes at LAH1/2 and LMH1/2, sometimes occurring in brief runs.
+Occasional spikes at LAM7/8, LAH7/8, LMH8-10, LPH9/10.
+Occasional spikes at LAC7/8, LOF5-8.
+Multiple left mesial temporal onset seizures with stimulation during mapping of stereoelectrodes.
+On Day 1 and Day 2, likely subclinical seizures were recorded with onset in or close to LPC7, with near-instantaneous involvement of LOF7 and LOC6. These were not seen subsequently, despite medication wean. No spontaneous mesial temporal seizures were observed.
