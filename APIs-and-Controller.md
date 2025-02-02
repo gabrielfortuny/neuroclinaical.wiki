@@ -5,7 +5,7 @@ The application interacts with a backend server hosting a **Large Language Model
 - **Endpoint**: `POST /summary`
 - **Description**: Takes extracted text and generates a summary with numerical data.
 
-## **Controllers Overview**
+## **Skeletal Controllers Overview**
 Controllers in the app handle user interactions, API requests, and data storage. The key controllers include:
 
 ### **1. DocumentController**
