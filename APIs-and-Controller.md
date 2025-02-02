@@ -76,26 +76,6 @@ The application interacts with a backend server hosting a **Large Language Model
 
 ---
 
-### **4. Validation API**
-- **Endpoint**: `POST /validate`
-- **Description**: Ensures the LLM’s generated summaries are factually correct based on the original document.
-- **Request:**
-  ```json
-  {
-    "documentId": "12345",
-    "summary": "The patient has diabetes and hypertension."
-  }
-  ```
-- **Response:**
-  ```json
-  {
-    "isValid": true,
-    "confidenceScore": 0.92
-  }
-  ```
-
----
-
 ## **Controllers Overview**
 Controllers in the app handle user interactions, API requests, and data storage. The key controllers include:
 
