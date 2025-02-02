@@ -1,4 +1,4 @@
-# *Skeletal Version*
+# **Skeletal Version**
 
 # **Storyboard:**
 ![image](https://github.com/user-attachments/assets/4ae0f428-dc0c-4bf1-81d2-3d0fb500b17f)
