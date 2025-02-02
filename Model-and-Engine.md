@@ -39,6 +39,7 @@ The LLM will return a summary of the text in JSON format to show the most releva
 ## *The LLM*
 Locally accessible endpoint for queries. Receives queries an replies (Black Box).
 
+<img width="506" alt="Screenshot 2025-02-02 at 3 53 28 PM" src="https://github.com/user-attachments/assets/8eeae2a7-41c7-4ccb-8ee2-40f57f42bc81" />
 
 
 ## *Example Summary*
