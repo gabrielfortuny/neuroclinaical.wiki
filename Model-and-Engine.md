@@ -25,7 +25,7 @@ Allows running of Python Scripts in Swift. This will be for the Frontend.
 
 https://github.com/pvieito/PythonKit
 
-# **Engine Architecture:**
+# **Model and Engine Architecture:**
 ![image](https://github.com/user-attachments/assets/51eb5f03-b153-4aeb-8b87-5715c26985aa)
 
 ## *The Main Handler*
