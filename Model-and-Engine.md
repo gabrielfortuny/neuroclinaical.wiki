@@ -8,6 +8,18 @@
 # *IronPDF*
 IronPDF will be used locally to extract images and text from any PDFs received. 
 
+https://ironpdf.com/python/
+
+# *Docx2TXT*
+Docx2txt will be used locally to extract text from any Docx files received.
+
+https://pypi.org/project/docx2txt/
+
+# *Local Storage*
+We will be using built-in swift functionality like UserDefaults for local storage of text data.
+
+# *DeepSeek-r1:32b*
+We will be using a DeepSeek instance for all LLM Processing of the data
 
 # **Engine Architecture:**
 ![image](https://github.com/user-attachments/assets/51eb5f03-b153-4aeb-8b87-5715c26985aa)
