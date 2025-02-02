@@ -2,7 +2,7 @@
 The application interacts with a backend server hosting a **Large Language Model (LLM)** via API calls. The primary APIs include:
 
 ### **LLM API**
-- **Endpoint**: `POST /summary`
+- **Endpoint**: `GET /summary`
 - **Input**: Takes extracted text
 - **Output**: Returns summary and numerical data in jSON format.
 
