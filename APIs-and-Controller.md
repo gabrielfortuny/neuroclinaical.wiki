@@ -1,14 +1,8 @@
 ## **APIs Overview**
 The application interacts with a backend server hosting a **Large Language Model (LLM)** via API calls. The primary APIs include:
 
-1. **Document Upload API** – Accepts a file, extracts text, and stores the document.
-2. **Summarization API** – Processes the extracted text and returns a summarized version along with numerical data.
-3. **Search API** – Allows querying specific information from a summarized document.
-4. **Validation API** – Ensures that the summary and search results align with the original content.
-
-### **1. Document Upload API**
-- **Endpoint**: `POST /upload`
-- **Description**: Receives a document, extracts plaintext and images, and stores it for future use.
+1. **Summarization API** – Processes the extracted text and returns a summarized version along with numerical data.
+2. **Search API** – Allows querying specific information from a summarized document.
 
 ---
 
