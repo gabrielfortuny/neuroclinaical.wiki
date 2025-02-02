@@ -3,7 +3,8 @@ The application interacts with a backend server hosting a **Large Language Model
 
 ### **LLM API**
 - **Endpoint**: `POST /summary`
-- **Description**: Takes extracted text and generates a summary with numerical data.
+- **Input**: Takes extracted text
+- **Output**: Returns summary and numerical data in jSON format.
 
 ## **Skeletal Controllers Overview**
 Controllers in the app handle user interactions, API requests, and data storage. The key controllers include:
