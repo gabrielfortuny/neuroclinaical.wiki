@@ -94,34 +94,10 @@ class SearchController {
 
 ---
 
-### **4. ValidationController**
-Handles checking LLM-generated content against the original document.
-
-**Key Functions:**
-```swift
-class ValidationController {
-    func validateSummary(documentId: String, summary: String, completion: @escaping (ValidationResponse?) -> Void) {
-        let url = URL(string: "https://api.example.com/validate")!
-        var request = URLRequest(url: url)
-        request.httpMethod = "POST"
-        request.httpBody = try? JSONSerialization.data(withJSONObject: ["documentId": documentId, "summary": summary])
-
-        URLSession.shared.dataTask(with: request) { data, _, _ in
-            guard let data = data else { return }
-            let validation = try? JSONDecoder().decode(ValidationResponse.self, from: data)
-            completion(validation)
-        }.resume()
-    }
-}
-```
-
----
-
 ## **Flow of the Application**
 1. **User uploads a document** → The document is stored and text is extracted.
 2. **Summarization request is sent** → The LLM generates a summary and extracts numerical data.
 3. **User performs a search** → The refined summary is returned with contextual references.
-4. **Validation is performed** → The summary is checked for hallucinations before being displayed.
 
 ---
 
