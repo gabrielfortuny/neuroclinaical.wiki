@@ -1,8 +1,7 @@
 ## **APIs Overview**
 The application interacts with a backend server hosting a **Large Language Model (LLM)** via API calls. The primary APIs include:
 
-1. **Summarization API** – Processes the extracted text and returns a summarized version along with numerical data.
-2. **Search API** – Allows querying specific information from a summarized document.
+**LLM API** – Processes the extracted text and returns a summarized version along with numerical data.
 
 ### **1. API Summary**
 - **Endpoint**: `POST /query` with summary = True
