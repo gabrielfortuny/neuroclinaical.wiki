@@ -35,3 +35,6 @@ The Main Handler is responsible for receiving queries from the Frontend in the f
 The application allows users to upload documents from their phone, storing them within the app for future reference. Upon upload, the app extracts plaintext and images from the document and stores them locally before transmitting the extracted content to a server hosting a large language model (LLM). The server processes this data and returns a summarized version of the text along with any numerical data in JSON format. For smaller queries, the application employs rule-based parsing to extract specific information, such as "day 1" to "day 3," ensuring quick and efficient retrieval of structured data. This allows users to get targeted insights without relying solely on full LLM processing.
 
 The LLM will return a summary of the text in JSON format to show the most relevant clinical details. It will also return a list of all of the seizures in the text, the seizure onset zone per seizure in text, and the drug information per day. It will graph the information to include seizure onset zone from report in graphical format, drug information from report in graphical format, analyze drug onset and offset and put into several day graph.
+
+## *The LLM*
+Locally accessible endpoint for queries. Receives queries an replies (Black Box).
