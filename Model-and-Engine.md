@@ -6,22 +6,22 @@
 # **Getting Started:**
 
 ## *IronPDF*
-IronPDF will be used locally to extract images and text from any PDFs received. 
+IronPDF will be used locally to extract images and text from any PDFs received. This is for the Frontend.
 
 https://ironpdf.com/python/
 
 ## *Docx2TXT*
-Docx2txt will be used locally to extract images and text from any Docx files received.
+Docx2txt will be used locally to extract images and text from any Docx files received. This is for the Frontend.
 
 https://pypi.org/project/docx2txt/
 
-## *DeepSeek-r1:32b*
-We will be using a DeepSeek instance for all LLM Processing of the data. 
+## *DeepSeek-r1:32b Through Ollama*
+We will be using a DeepSeek instance for all LLM Processing of the data. This is for the Backend. 
 
 https://ollama.com/library/deepseek-r1
 
 ## *PythonKit*
-Allows running of Python Scripts in Swift
+Allows running of Python Scripts in Swift. This will be for the Frontend.
 
 https://github.com/pvieito/PythonKit
 
