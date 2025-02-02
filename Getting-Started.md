@@ -24,4 +24,10 @@ We will be using a DeepSeek instance for all LLM Processing of the data. This is
 
 https://ollama.com/library/deepseek-r1
 
+### *Flask*
+
+Flask will be used to set up all internal end points for communication.
+
+https://flask.palletsprojects.com/en/stable/
+
 # Build and Run
