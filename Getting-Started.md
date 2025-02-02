@@ -30,4 +30,10 @@ Flask will be used to set up all internal end points for communication.
 
 https://flask.palletsprojects.com/en/stable/
 
+### *HuggingFace Transformer*
+
+For additional DeepSeek training purposes.
+
+https://huggingface.co/docs/transformers/en/index
+
 # Build and Run
