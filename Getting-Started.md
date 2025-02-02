@@ -1,5 +1,3 @@
-# Getting Started
-
 # Direct Dependencies
 
 ## Front-end Dependencies
