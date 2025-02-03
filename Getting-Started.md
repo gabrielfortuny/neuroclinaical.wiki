@@ -20,7 +20,7 @@ https://github.com/pvieito/PythonKit
 ## Back-end Dependencies
 
 ### *DeepSeek-r1:32b Through Ollama*
-We will be using a DeepSeek instance for all LLM Processing of the data. This is for the Backend. 
+We will be using a DeepSeek instance for all LLM Processing of the data.
 
 https://ollama.com/library/deepseek-r1
 
