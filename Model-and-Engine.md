@@ -15,7 +15,23 @@ The application allows users to upload documents and supplementary materials fro
 The LLM will return a summary of the text in JSON format to show the most relevant clinical details. It will also return a list of all of the seizures in the text, the seizure onset zone per seizure in text, and the drug information per day. It will graph the information to include seizure onset zone from report in graphical format, drug information from report in graphical format, analyze drug onset and offset and put into several day graph.
 
 ## *The LLM*
-Locally accessible endpoint for queries. Receives queries an replies (Black Box).
+The LLM (Large Language Model) is a locally accessible endpoint designed to process user queries and return relevant clinical data. This system operates as a black box, where the LLM receives structured queries and produces precise responses, all while maintaining confidentiality and processing efficiency. The LLM's key responsibilities and features include:
+
+Text Processing: The LLM processes plaintext extracted from documents uploaded by users, which may contain medical reports, seizure data, drug details, and clinical notes. The LLM parses this text to identify key clinical information, such as seizure details, drug information, and onset/offset data.
+Summarization and Insight Extraction:
+The LLM is tasked with summarizing large medical documents and returning the most relevant clinical details in JSON format. This summary includes key insights like seizure types, frequencies, onset zones, and drug-related information.
+It extracts and organizes all relevant seizures and drug treatments mentioned in the report, ensuring the user can access both a quick overview and more granular details.
+Seizure and Drug Data Extraction:
+Seizure Analysis: The LLM identifies and lists each seizure mentioned in the text. For each seizure, it provides data such as the seizure onset zone, seizure classification, and related clinical findings.
+Drug Information: The LLM extracts information on drug treatments administered during the study period, including dosage, timing (onset and offset), and any specific outcomes or side effects.
+Graphical Representation:
+Seizure Onset Zone: The LLM generates a graphical representation of the seizure onset zone for each reported seizure. This visualizes the spatial distribution of seizures and can be integrated into the application for enhanced user interpretation.
+Drug Information Graphs: A graph is generated that visualizes the drug information across the study period. The graph shows the onset and offset of drug treatments, helping to identify trends in seizure control relative to drug administration.
+Drug Efficacy Over Time: The LLM also analyzes the effects of the drugs over multiple days, generating a series of graphs that show drug efficacy and correlation with seizure occurrences. This includes identifying drug onset and offset times, and visualizing any gaps in drug administration or fluctuations in seizure activity.
+Structured Data Outputs:
+The system returns structured data in JSON format, including the list of seizures, their onset zones, and relevant drug information for each day. This data can be used for further analysis or visualization by the user, as well as for comparison against other data points.
+Continuous Learning:
+The LLM incorporates continuous feedback loops to improve its processing accuracy over time, especially with regard to domain-specific medical terminology and context. It learns from each processed report to refine its understanding of seizure dynamics, drug interactions, and other clinical phenomena, making it more efficient in subsequent use cases.
 
 
 
