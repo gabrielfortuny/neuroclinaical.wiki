@@ -1,39 +1,17 @@
-# Direct Dependencies
+# Getting Started
 
-## Front-end Dependencies
+## Direct Dependencies
 
-### *IronPDF*
-IronPDF will be used locally to extract images and text from any PDFs received.
+### Front-end Dependencies
 
-https://ironpdf.com/python/
+- [IronPDF](https://ironpdf.com/python/): Extracts images and text from any PDFs uploaded.
+- [Docx2txt](https://pypi.org/project/docx2txt/): Extracts images and text from any Docx files uploaded.
+- [PythonKit](https://github.com/pvieito/PythonKit): Allows running of Python Scripts in Swift.
 
-### *Docx2TXT*
-Docx2txt will be used locally to extract images and text from any Docx files received.
+### Back-end Dependencies
 
-https://pypi.org/project/docx2txt/
+- [DeepSeek-r1](https://ollama.com/library/deepseek-r1): Processes all LLM data.
+- [Flask](https://flask.palletsprojects.com/en/stable/): Sets up internal endpoints for communication.
+- [HuggingFace Transformer](https://huggingface.co/docs/transformers/en/index): Provides additional training for DeepSeek.
 
-### *PythonKit*
-Allows running of Python Scripts in Swift.
-
-https://github.com/pvieito/PythonKit
-
-## Back-end Dependencies
-
-### *DeepSeek-r1:32b Through Ollama*
-We will be using a DeepSeek instance for all LLM Processing of the data.
-
-https://ollama.com/library/deepseek-r1
-
-### *Flask*
-
-Flask will be used to set up all internal end points for communication.
-
-https://flask.palletsprojects.com/en/stable/
-
-### *HuggingFace Transformer*
-
-For additional DeepSeek training purposes.
-
-https://huggingface.co/docs/transformers/en/index
-
-# Build and Run
+## Build and Run
