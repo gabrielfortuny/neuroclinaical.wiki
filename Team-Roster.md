@@ -3,7 +3,7 @@
 ### Christina Sheckler - Leader
 ### Daanish Lateef
 ### Cole Morehouse
- Cole has been an integral part of this team. Most of his time has been spent working on the backend. His most significant contributions have been to the patients, reports, users, and supplemental_materials endpoints. He was heavily involved in the planning and setup for the project, then led the QA team as the project progressed.
+ Cole has been an integral part of this team. Most of his time has been spent working on the backend. His most significant contributions have been to the patients, reports, users, and supplemental_materials endpoints. He was heavily involved in the planning and setup for the project, then led the QA team as the project progressed. On the QA team, he assisted in debugging almost all parts of the backend and created the test suite.
 ### Gabriel Fortuny
 ### Shu Zhang
 ### Markian Voronovych - Leadererest
