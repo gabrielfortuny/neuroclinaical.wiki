@@ -4,9 +4,7 @@
 
 ### Front-end Dependencies
 
-- [IronPDF](https://ironpdf.com/python/): Extracts images and text from any PDFs uploaded.
-- [Docx2txt](https://pypi.org/project/docx2txt/): Extracts images and text from any Docx files uploaded.
-- [PythonKit](https://github.com/pvieito/PythonKit): Allows running of Python Scripts in Swift.
+- [Alamofire](https://github.com/Alamofire/Alamofire): helps with networking, especially with images.
 
 ### Back-end Dependencies
 
@@ -19,7 +17,9 @@
 - [Docker](https://www.docker.com/)
 - [Visual Studio Code](https://code.visualstudio.com/) with [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension (recommended)
 
-### Developing in the Dev Container
+### Backend
+
+## Developing in the Dev Container
 
 1. Clone the repository.
 
@@ -33,3 +33,7 @@
    docker-compose build
    docker-compose up
    ```
+
+### Frontend
+
+## Clone the repo and open in XCode.
