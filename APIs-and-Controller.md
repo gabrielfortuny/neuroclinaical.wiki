@@ -12,9 +12,14 @@ The application interacts with a backend server hosting a Large Language Model (
 We run the models using Ollama, meaning we have the modularity to switch out models easily. While we started with DeepSeek, we pivoted to use the Gemma model. Theoretically speaking, any model can be switched in based on admin preferences. Stronger models lead to significantly improved accuracy.
 
 2. **Primary Backend API**
-    - We documented this in a standardized OpenAPI format located in: [Endpoints documented](https://github.com/gabrielfortuny/neuroclinaical/blob/main/docs/openapi.yaml)
+    - We documented this in a standardized OpenAPI format. These can be opened up with the tool Swagger for a descriptive UI: [Endpoints documented](https://github.com/gabrielfortuny/neuroclinaical/blob/main/docs/openapi.yaml)
 
-We explore the usage of these endpoints in our controllers section, which describes how we manage requests to different endpoints.
+The primary backend endpoints can be broken up into several prefixes:
+    - `/user/` Which is responsible for user registration, user data updates, and user login.
+    - `/reports/` Which is responsible for uploading reports, analyzing them, fetching data associated with them, and images.
+    - `/chat/` Which is responsible for sending specific queries about reports for analysis.
+    - `/patients/` Which is responsible for creating patients and fetching their data, independent of which report that data may belong to.
+    - `/supplementary/` Allows for the upload and fetching of non-analyzed materials that a user wishes to associate with a patient.
 
 ## **Controllers**
 
