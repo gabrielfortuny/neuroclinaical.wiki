@@ -15,11 +15,11 @@ We run the models using Ollama, meaning we have the modularity to switch out mod
     - We documented this in a standardized OpenAPI format. These can be opened up with the tool Swagger for a descriptive UI: [Endpoints documented](https://github.com/gabrielfortuny/neuroclinaical/blob/main/docs/openapi.yaml)
 
 The primary backend endpoints can be broken up into several prefixes:
-    - Prefix `/user/` Which is responsible for user registration, user data updates, and user login.
-    - Prefix `/reports/` Which is responsible for uploading reports, analyzing them, fetching data associated with them, and images.
-    - Prefix `/chat/` Which is responsible for sending specific queries about reports for analysis.
-    - Prefix `/patients/` Which is responsible for creating patients and fetching their data, independent of which report that data may belong to.
-    - Prefix `/supplementary/` Allows for the upload and fetching of non-analyzed materials that a user wishes to associate with a patient.
+* Prefix `/user/` Which is responsible for user registration, user data updates, and user login.
+* Prefix `/reports/` Which is responsible for uploading reports, analyzing them, fetching data associated with them, and images.
+* Prefix `/chat/` Which is responsible for sending specific queries about reports for analysis.
+* Prefix `/patients/` Which is responsible for creating patients and fetching their data, independent of which report that data may belong to.
+* Prefix `/supplementary/` Allows for the upload and fetching of non-analyzed materials that a user wishes to associate with a patient.
 
 ## **Controllers**
 
