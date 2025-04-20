@@ -19,7 +19,7 @@
 
 ### Backend
 
-## Developing in the Dev Container
+#### Developing in the Dev Container
 
 1. Clone the repository.
 
@@ -36,4 +36,4 @@
 
 ### Frontend
 
-## Clone the repo and open in XCode.
+#### Clone the repo and open in XCode.
