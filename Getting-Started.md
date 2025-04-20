@@ -10,7 +10,7 @@
 
 ### Back-end Dependencies
 
-- See our [requirements.txt](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/requirements.txt).
+- See our [requirements.txt](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/requirements.txt). These will be installed automatically with Docker.
 
 ## Build and Run
 
