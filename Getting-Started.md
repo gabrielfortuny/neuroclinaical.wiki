@@ -10,9 +10,7 @@
 
 ### Back-end Dependencies
 
-- [DeepSeek-r1](https://ollama.com/library/deepseek-r1): Processes all LLM data.
-- [Flask](https://flask.palletsprojects.com/en/stable/): Sets up internal endpoints for communication.
-- [HuggingFace Transformer](https://huggingface.co/docs/transformers/en/index): Provides additional training for DeepSeek.
+- See our [requirements.txt](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/requirements.txt).
 
 ## Build and Run
 
