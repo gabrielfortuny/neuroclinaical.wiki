@@ -32,7 +32,6 @@
 2. Open the repository in Visual Studio Code.
 
    ```bash
-   code neuroclinaical
+   docker-compose build
+   docker-compose up
    ```
-
-3. Reopen the repository in the dev container when prompted, or click the remote window button in the bottom left corner and select "Reopen in Container".
