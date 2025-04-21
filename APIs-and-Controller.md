@@ -28,7 +28,7 @@ Controllers in the app handle user interactions, API requests, and data storage.
 1. **[UploadController](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/app/services/data_upload/uploadHandlers.py)**
     - **Description:** Handles document upload, text extraction, and local storage of reports.
     - **Functionality Breakdown:** Receives an instantiated but unpopulated report object as well as the file path to what it is responsible for analyzing. Extracts text and images from a file at the given file path, uses this text to generate a summary, and stores it. Stores images it has extracted locally for further usage. Uses previously extracted text and breaks it into days, feeds those days into analysis to record and store seizures and drug administration in order to create a report instance in persistent memory.
-    -**Structure Breakdown:** Ignores the content type when called and modularly calls the correct functor to extract data for that particular content type. Currently supports Docx and PDF.
+    - **Structure Breakdown:** Ignores the content type when called and modularly calls the correct functor to extract data for that particular content type. Currently supports Docx and PDF.
 
 
 2. **SendRequestToModel**
