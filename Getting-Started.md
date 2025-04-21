@@ -1,39 +1,59 @@
 # Getting Started
 
-## Direct Dependencies
+Our project is fully containerized using Docker. Docker ensures that all dependencies are handled seamlessly, making the setup process straightforward.
 
-### Front-end Dependencies
+## Prerequisites
 
-- [Alamofire](https://github.com/Alamofire/Alamofire): helps with networking, especially with images.
+Before getting started, ensure you have the following installed on your system:
 
-### Back-end Dependencies
+* [Git](https://git-scm.com/)
+* [Docker](https://www.docker.com/)
+* [Docker Compose](https://docs.docker.com/compose/install/) (comes bundled with Docker Desktop)
 
-- See our [requirements.txt](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/requirements.txt). These will be installed automatically with Docker.
+## Setting Up the Project
 
-## Build and Run
+1. Clone the Repository
 
-### Prerequisites
+Start by cloning the Neuroclinical repository to your local machine:
+```bash
+git clone https://github.com/gabrielfortuny/neuroclinaical.git
+cd neuroclinaical
+```
 
-- [Docker](https://www.docker.com/)
-- [Visual Studio Code](https://code.visualstudio.com/) with [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension (recommended)
+2. Start the Docker Containers
 
-### Backend
+The project uses Docker Compose to manage multiple services. When you start the containers, the following services will be launched:
 
-#### Developing in the Dev Container
+* Flask Backend: The core backend handling API requests.
+* PostgreSQL Database: The database for storing all data.
+* Ollama Instance: Runs LLMs.
+* Flask Web Frontend: A supplementary web interface for managing patients and documents outside of the iOS app.
 
-1. Clone the repository.
+To start the containers, simply run:
+```bash
+docker-compose up
+```
+This command will build the Docker images (if not already built) and launch the containers.
 
-   ```bash
-   git clone git@github.com:gabrielfortuny/neuroclinaical.git
-   ```
+3. Access the Application
 
-2. Open the repository in Visual Studio Code.
+Once the containers are running:
+* The backend API will be available at http://localhost:8000/.
+* The web frontend can be accessed in your browser at http://localhost:8001/.
+* PostgreSQL and Ollama are only accessible to the backend Flask container on a private network.
 
-   ```bash
-   docker-compose build
-   docker-compose up
-   ```
+4. Stopping the Containers
 
-### Frontend
+To stop the running containers, use:
+```bash
+docker-compose down
+```
+This will gracefully shut down all the services.
 
-#### Clone the repo and open in XCode.
+## Notes
+
+* Make sure Docker is running on your system before starting the containers.
+* If you encounter any issues during setup, check the logs in Docker Desktop or by running:
+```bash
+docker-compose logs
+```
