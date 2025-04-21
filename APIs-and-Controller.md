@@ -31,7 +31,7 @@ Controllers in the app handle user interactions, API requests, and data storage.
     - **Structure Breakdown:** Ignores the content type when called and modularly calls the correct functor to extract data for that particular content type. Currently supports Docx and PDF.
 
 
-2. **SendRequestToModel**
+2. **[SendRequestToModel](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/app/services/data_upload/nlpRequestHandler.py)**
     - **Description:** Handles sending extracted text to the LLM and receiving data in any format.
     - **Functionality Breakdown:** Receives a request to be sent and ensures it is received by the LLM. Returns just the response, abstracting away unnecessary metadata.
     - **Structure Breakdown:** Ignores the type of request it is receiving to be sent and allows modularity in how we handle calls to Ollama and if we ever wanted to switch it out to be hosted non-locally or to a model not supported by Ollama through its local hosting capabilities. 
