@@ -21,13 +21,20 @@ The primary backend endpoints can be broken up into several prefixes with define
 * Prefix `/patients/` Which is responsible for creating patients and fetching their data, independent of which report that data may belong to.
 * Prefix `/supplementary/` Allows for the upload and fetching of non-analyzed materials that a user wishes to associate with a patient.
 
-## **Controllers**
+## **Backend Controllers**
 
 Controllers in the app handle user interactions, API requests, and data storage. The key controllers include:
 
-**1. DocumentController**
-    - **Description:** Handles document upload, text extraction, and local storage.
+**1. [UploadController](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/app/services/data_upload/uploadHandlers.py)**
+    - **Description:** Handles document upload, text extraction, and local storage of reports.
+    - **Functionality Breakdown:** Receives an instantiated but unpopulated report object as well as the file path to what it is responsible for analyzing. Extracts text and images from a file at the given file path, uses this text to generate a summary, and stores it. Stores images it has extracted locally for further usage. Uses previously extracted text and breaks it into days, feeds those days into analysis to record and store seizures and drug administration in order to create a report instance in persistent memory.
+    -**Structure Breakdown:** Ignores the content type when called and modularly calls the correct functor to extract data for that particular content type. Currently supports Docx and PDF.
 
 
-**2. SummarizationController**
-    - **Description:** Handles sending extracted text to the LLM and receiving the summary and numerical data.
+**2. SendRequestToModel**
+    - **Description:** Handles sending extracted text to the LLM and receiving data in any format.
+    - **Functionality Breakdown:** Receives a request to be sent and ensures it is received by the LLM. Returns just the response, abstracting away unnecessary metadata.
+    - **Structure Breakdown:** Ignores the type of request it is receiving to be sent and allows modularity in how we handle calls to Ollama and if we ever wanted to switch it out to be hosted non-locally or to a model not supported by Ollama through its local hosting capabilities. 
+
+
+## **H**
