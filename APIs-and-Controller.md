@@ -6,7 +6,7 @@ The application interacts with a backend server hosting a Large Language Model (
 
 1. **LLM API (Restricted to calls from Primary Backend API)**
     - **Endpoint**: `GET /api/generate`
-    - **Input**: Takes extracted text
+    - **Input**: Take a query with information for analysis attached
     - **Output**: Returns an answer as any LLM
 
 We run the models using Ollama, meaning we have the modularity to switch out models easily. While we started with DeepSeek, we pivoted to use the Gemma model. Theoretically speaking, any model can be switched in based on admin preferences. Stronger models lead to significantly improved accuracy.
