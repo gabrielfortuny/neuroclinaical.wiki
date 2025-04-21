@@ -1,4 +1,11 @@
-# View UI/UX
+# UI/UX Flow Diagram
+
+![](https://keep.google.com/u/1/media/v2/1SBFUp-BnH1PxDGq5kMciUM4x10JoFxsQ2spFscnFmx2ghoueiz8DQQfyxzIYo2aP/1uZ6vYgcVAYfMh26oVZvEa_x4CsoQiSDHHFzBd2Lf5oUFIO-fDM4gQuOpZGNCBg?sz=512&accept=image%2Fgif%2Cimage%2Fjpeg%2Cimage%2Fjpg%2Cimage%2Fpng%2Cimage%2Fwebp)
+
+
+
+
+
 Our final UI/UX design is centered around allowing for easy navigating between patients to view their respective data summaries, as well as allowing for access to the AI so that the user can ask for deeper insight about the patient. 
 
 We have incorporated feedback from our usability testing to make the User Interface more clear with the goal of enhancing the User Experience of our app. We renamed some buttons like changing "View Raw Data" to "View Raw Files" and changed "Search" to "Ask AI" in order to be more clear. This was because our usability tests showed that many users has difficulty understanding how to access and use these features in our app, so adding clarity should help alleviate this issue.  
