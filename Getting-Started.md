@@ -6,54 +6,61 @@ Our project is fully containerized using Docker. Docker ensures that all depende
 
 Before getting started, ensure you have the following installed on your system:
 
-* [Git](https://git-scm.com/)
-* [Docker](https://www.docker.com/)
-* [Docker Compose](https://docs.docker.com/compose/install/) (comes bundled with Docker Desktop)
+- [Git](https://git-scm.com/)
+- [Docker](https://www.docker.com/)
+- [Docker Compose](https://docs.docker.com/compose/install/) (comes bundled with Docker Desktop)
 
 ## Setting Up the Project
 
-1. Clone the Repository
+### Clone the Repository
 
 Start by cloning the Neuroclinical repository to your local machine:
+
 ```bash
 git clone https://github.com/gabrielfortuny/neuroclinaical.git
 cd neuroclinaical
 ```
 
-2. Start the Docker Containers
+### Start the Docker Containers
 
 The project uses Docker Compose to manage multiple services. When you start the containers, the following services will be launched:
 
-* Flask Backend: The core backend handling API requests.
-* PostgreSQL Database: The database for storing all data.
-* Ollama Instance: Runs LLMs.
-* Flask Web Frontend: A supplementary web interface for managing patients and documents outside of the iOS app.
+- Flask Backend: The core backend handling API requests.
+- PostgreSQL Database: The database for storing all data.
+- Ollama Instance: Runs LLMs.
+- Flask Web Frontend: A supplementary web interface for managing patients and documents outside of the iOS app.
 
 To start the containers, simply run:
+
 ```bash
 docker-compose up
 ```
+
 This command will build the Docker images (if not already built) and launch the containers.
 
-3. Access the Application
+### Access the Application
 
 Once the containers are running:
-* The backend API will be available at http://localhost:8000/.
-* The web frontend can be accessed in your browser at http://localhost:8001/.
-* PostgreSQL and Ollama are only accessible to the backend Flask container on a private network.
 
-4. Stopping the Containers
+- The backend API will be available at http://localhost:8000/.
+- The web frontend can be accessed in your browser at http://localhost:8001/.
+- PostgreSQL and Ollama are only accessible to the backend Flask container on a private network.
+
+### Stopping the Containers
 
 To stop the running containers, use:
+
 ```bash
 docker-compose down
 ```
+
 This will gracefully shut down all the services.
 
 ## Notes
 
-* Make sure Docker is running on your system before starting the containers.
-* If you encounter any issues during setup, check the logs in Docker Desktop or by running:
+- Make sure Docker is running on your system before starting the containers.
+- If you encounter any issues during setup, check the logs in Docker Desktop or by running:
+
 ```bash
 docker-compose logs
 ```
