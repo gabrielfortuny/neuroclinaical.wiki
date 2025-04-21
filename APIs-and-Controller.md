@@ -41,3 +41,8 @@ Controllers in the app handle user interactions, API requests, and data storage.
     - **Description:** Handles creation of graphs 
     - **Functionality Breakdown:** Takes existing data for a patient from the database and turns it into up to 8 different graphs. 
     - **Structure Breakdown:** Allows for modularity in our graph creation; Changes to existing graphs or increasing the number of graphs offered only requires extensions of this function to be supported.
+
+## **Front End API Usage**
+
+1. **Reports Endpoints**
+   - We utilize reports enpoints
