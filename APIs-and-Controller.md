@@ -52,11 +52,14 @@ While these are both complete and functional, they are not utilized by our demo 
 We utilize the reports endpoints to allow users to upload data for patients through a post request directly to "/reports/" using a JSON containing the patient ID and the file. This returns to us the new report ID for us to use in the future and a message telling us the report was successfully uploaded. We use get requests to "/reports/<report_id>" to later get summary information for the report once the user clicks on the summary display. We utilize "reports/<int:report_id>/image_ids" to get all the ids of the images that were extracted from the report, which we later display inline by doing individual queries to grab those images using "reports/<int:image_id>/image". We allow the user to redownload the report they uploaded using "reports/<int:report_id>/download".
 
 2. **Supplemental Materials Endpoints**
+
 We utilize "/supplemental_materials" to upload any data that isn't meant to be analyzed but mean to be easily accessible. This returns as an ID we can use to redownload it through "/supplemental_materials/<int:id>/download".
 
 3. **Patients Endpoints**
+
 We utilize the patient endpoints for creating patients through post requests to "/patients/". For fetching all patients and patient-related data we use a get request to "/patients/" and a get request to "/patients/<int:patient_id>", respectively, where we are returned patient IDs and patient name information. To get the reports associated with a patient we use "patients/<int:patient_id>/reports" to acquire the report IDs, which we can use to fetch individual reports to display to the user. This allows us to get report summaries. We use a similar endpoint "patients/<int:patient_id>/supplemental_materials" to get the IDs of supplemental materials for further fetching. Finally, to fetch the graphs we need for to display for the user in their data view, we access "patients/<int:patient_id>/graph/<int:graph_number>", where graph number is a known variation of the 8 possible graphs we could possible output.
 
 4. **Chat Endpoints**
+
 There is only one chat endpoint, and it is used for sending queries we want analyzed in reference to a report, this endpoint is "chat/<int:report_id>/messages" where we provide a JSON holding a query and receive a JSON with our response under the key "message". This is used when the user enters a search query and awaits a response.
 
