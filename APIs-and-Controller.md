@@ -37,4 +37,7 @@ Controllers in the app handle user interactions, API requests, and data storage.
     - **Structure Breakdown:** Ignores the type of request it is receiving to be sent and allows modularity in how we handle calls to Ollama and if we ever wanted to switch it out to be hosted non-locally or to a model not supported by Ollama through its local hosting capabilities. 
 
 
-## **H**
+3. **[MakePlot2](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/app/services/create_graphs/create_graphs.py)**
+    - **Description:** Handles creation of graphs 
+    - **Functionality Breakdown:** Takes existing data for a patient from the database and turns it into up to 8 different graphs. 
+    - **Structure Breakdown:** Allows for modularity in our graph creation; Changes to existing graphs or increasing the number of graphs offered only requires extensions of this function to be supported.
