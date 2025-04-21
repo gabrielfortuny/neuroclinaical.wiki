@@ -45,7 +45,8 @@ Controllers in the app handle user interactions, API requests, and data storage.
 ## **Front End API Usage**
 
 0. **User Endpoints**
-While these are both complete and functional, they are not utilized by our demo and therefore outside the scope of this overview.
+
+While these are both complete and functional, they are not utilized by our demo and therefore outside the scope of this overview. They are responsible for assigining and setting keys for access while registering, logging in, and changing user credentials.
 
 1. **Reports Endpoints**
 
