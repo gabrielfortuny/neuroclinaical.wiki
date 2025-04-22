@@ -2,17 +2,19 @@
 
 ## Christina Sheckler - Leader
 
+
+
 ## Daanish Lateef
 
 Primary Role was Quality Assurance for the Backend by testing the API endpoints. Documented behavior in spreadsheets to aid debugging. Additionally provided minor bugfixes to backend code. Also helped with UI/UX design and iteration on UI/UX based on usability testing feedback.
 
 ## Cole Morehouse
 
-Cole has been an integral part of this team. Most of his time has been spent working on the backend. His most significant contributions have been to the patients, reports, users, and supplemental_materials endpoints. He was heavily involved in the planning and setup for the project, then led the QA team as the project progressed. On the QA team, he assisted in debugging almost all parts of the backend and created the test suite.
+I have been an integral part of this team. Most of my time has been spent working on the backend.  My most significant contributions have been to the patients, reports, users, and supplemental_materials endpoints. I was heavily involved in the planning and setup for the project, then led the QA team as the project progressed. On the QA team, I assisted in debugging almost all parts of the backend and creating the test suite.
 
 ## Gabriel Fortuny
 
-Gabriel was involved in multiple aspects of the project, but mainly focused on software architecture and backend development. He designed the containerized backend using Docker, configuring Flask, PostgreSQL, and Ollama to support a scalable and maintainable development workflow. He also led the database schema design and API design, writing clear OpenAPI documentation to facilitate smooth coordination between subteams. In addition to implementing several API endpoints, Gabriel built the web portal frontend to provide more options to users. He regularly reviewed pull requests to maintain code quality, and his coordination across team members helped align efforts and resolve integration issues efficiently.
+I was involved in multiple aspects of the project, but mainly focused on software architecture and backend development. I designed the containerized backend using Docker, configuring Flask, PostgreSQL, and Ollama to support a scalable and maintainable development workflow. I also led the database schema design and API design, writing clear OpenAPI documentation to facilitate smooth coordination between subteams. In addition to implementing several API endpoints, I built the web portal frontend to provide more options to users. I regularly reviewed pull requests to maintain code quality, and my coordination across team members helped align efforts and resolve integration issues efficiently.
 
 ## Shu Zhang
 
