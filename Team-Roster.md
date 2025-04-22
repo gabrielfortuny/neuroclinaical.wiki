@@ -20,7 +20,7 @@ I was involved in multiple aspects of the project, but mainly focused on softwar
 ## Shu Zhang
 
 I contributed primarily to the frontend development and UI/UX design of our Neuro ClinAIcal application. I implemented the user registration and sign‑in page in SwiftUI and collaborated with the backend team to integrate the SessionManager for smooth API communication.
-I also supported the data visualization effort by mapping API responses to Swift Charts components, defining data models for the seizure and medication graphs, and configuring dynamic updates. Additionally, I led UI/UX prototyping sessions—developing wireframes, gathering usability feedback, and iterating on high‑fidelity mockups to refine navigation flow, color schemes, and accessibility. My work enhanced the frontend’s usability and overall user engagement.
+I also supported the data visualization effort by mapping API responses to Swift Charts components, defining data models for the seizure and medication graphs, and configuring dynamic updates. Additionally, I worked with UI/UX prototyping sessions—developing wireframes, gathering usability feedback, and iterating on high‑fidelity mockups to refine navigation flow, color schemes, and accessibility. My work enhanced the frontend’s usability and overall user engagement.
 
 ## Markian Voronovych - Leadererest
 
