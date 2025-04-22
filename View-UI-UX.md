@@ -39,6 +39,16 @@ The addition of a heatmap overlay and seizure duration visuals was based on clin
 
 ---
 
+### Summary and Ask AI
+This section of the UI allows users to interface with the LLM. LLM output is visible in the summary section, which is where a summary of the pdfs provided for a patient are provided. Additionally, users can ask the LLM questions and receive a response with highlighted points from the original pdf. 
+
+![](https://i.imgur.com/LZbbE2v.png)
+
+![](https://i.imgur.com/5AtLF6L.png)
+
+
+---
+
 ### Usability Testing Summary
 User feedback was instrumental in shaping the current design. Qualitatively, users expressed difficulty distinguishing between dropdown menu actions and were confused by ambiguous button labels such as "Search." The process for uploading PDF files was not intuitive, and the use of similar icons for distinct actions added to the confusion. These issues led to meaningful changes in both layout and labeling across the application.
 
