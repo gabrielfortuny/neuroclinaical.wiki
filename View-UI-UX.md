@@ -14,6 +14,9 @@ The user interface of NeuroClinAIcal is designed to facilitate intuitive navigat
 ### Dashboard View
 The dashboard, implemented in [dashboard.py](https://github.com/gabrielfortuny/neuroclinaical/blob/main/frontend/web/app/routes/dashboard.py), serves as the main entry point for interacting with patient records. It provides a concise and clickable list of patients. Initially, the UI featured a "+" icon on the dropdown menu, which many users mistakenly interpreted as a function to add a new patient. To address this issue, the icon was replaced with a downward arrow, which better signifies a dropdown. Additionally, a clearly marked "+" icon was added to the Add Patient button to eliminate ambiguity. These changes emerged directly from usability testing that indicated confusion over iconography and interaction flow.
 
+![](https://i.imgur.com/y1PIZqB.png)
+
+
 ---
 
 ### Patient Detail View
