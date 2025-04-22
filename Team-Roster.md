@@ -2,6 +2,7 @@
 
 ## Christina Sheckler - Leader
 
+I contributed to both the NLP and visualization components of our project. On the NLP side, I designed the chat system by chunking the patient's medical report and using clinical embeddings to retrieve the five most relevant chunks to the user's input query. These chunks were then fed into a small large language model (LLM), and the chunks were shown alongside the LLM's answer to the users question to reduce hallucinations and increase transparency. I also implemented code to handle ambiguities in LLM responses before sending them to the backend database. On the visualization side, I created graphs summarizing drug and seizure data, and developed a seizure electrode heatmap. To make the heatmap more interpretable, I wrote an algorithm that categorized electrodes by left, right, and center hemispheres and then grouped them by brain region to maximize visual separation. I also reviewed clinical literature on standardized language to inform my prompt engineering, ensuring the model emphasized the most relevant clinical details.
 
 
 ## Daanish Lateef
