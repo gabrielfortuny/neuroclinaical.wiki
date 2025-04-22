@@ -22,6 +22,7 @@ I was involved in multiple aspects of the project, but mainly focused on softwar
 I contributed primarily to the frontend development and UI/UX design of our Neuro ClinAIcal application. I implemented the user registration and sign‑in page in SwiftUI and collaborated with the backend team to integrate the SessionManager for smooth API communication.
 I also supported the data visualization effort by mapping API responses to Swift Charts components, defining data models for the seizure and medication graphs, and configuring dynamic updates. Additionally, I worked with UI/UX prototyping sessions—developing wireframes, gathering usability feedback, and iterating on high‑fidelity mockups to refine navigation flow, color schemes, and accessibility. My work enhanced the frontend’s usability and overall user engagement.
 
-## Markian Voronovych - Leadererest
+## Markian Voronovych 
+My focus was the backend, general SOLID Architecture enforcement, and some NLP work. My implementations were the bridge between NLP and the Flask Backend. In collaboration with Christina, I completed: AI Chat, Summarization, Drug Extraction, and Seizure extraction as well as the Upload controller logic. These were later reviewed, and some work was refactored with the help of Cole and Gabe. Additionally, I completed the login user endpoints and the token verification with Cole, before we cut token verification to provide for an easier demo flow. Outside of code, my work was focused on refining presentations, writing documentation for the Engine architecture and writing the API and Controller documentation, once again in collaboration with Gabe. The backend architecture of the entire project was designed by Gabe, Cole, and I before any code was written. I regularly overlooked documentation and implementations to enforce clean architecture principles and ensure a modular design, while keeping in mind time constraints.
 
-## Adam Nehme - Leaderer
+## Adam Nehme
