@@ -24,12 +24,18 @@ Patient detail pages are managed through [patients.py](https://github.com/gabrie
 
 To resolve these problems, the team renamed the "View Raw Data" button to "View Files," which better reflected the action users were expected to take. The AI-related interaction button was changed from "Search" to "Ask AI," making its purpose immediately understandable. Dropdown menu behavior was standardized so all actions now follow predictable interaction patterns. Navigation between patient profiles was also refined, ensuring that users no longer needed to minimize their current view to access another patient’s data.
 
+![](https://i.imgur.com/bWC3QiO.png)
+
+
 ---
 
 ### Data Visualization and Toggle Interface
 This section of the UI, offers multiple layers of interactive visualizations. The seizure graph is enhanced with toggles that allow users to overlay additional data, such as seizure onset zone (SOZ) information and drug treatment correlations. Users can activate these toggles individually or in combination to gain multifaceted insights into patient data. Visual cues, such as highlights, indicate which data layers are active.
 
 The addition of a heatmap overlay and seizure duration visuals was based on clinician feedback, which emphasized the need for more granular and customizable views. These enhancements provide richer, context-sensitive data interpretation while maintaining a clean and intuitive interface.
+
+![](https://i.imgur.com/EFO1aoJ.png)
+
 
 ---
 
