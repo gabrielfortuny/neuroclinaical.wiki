@@ -26,9 +26,12 @@ cd neuroclinaical
 The project uses Docker Compose to manage multiple services. When you start the containers, the following services will be launched:
 
 - Flask Backend: The core backend handling API requests.
+  - All Python dependencies in `backend/requirements.txt` are automatically installed.
 - PostgreSQL Database: The database for storing all data.
 - Ollama Instance: Runs LLMs.
+  - Automatically pulls required LLMs as described in `backend/ollama/Modelfile`.
 - Flask Web Frontend: A supplementary web interface for managing patients and documents outside of the iOS app.
+  - Also automatically installs dependencies in `frontend/web/requirements.txt`.
 
 To start the containers, simply run:
 
