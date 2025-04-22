@@ -11,7 +11,7 @@ Primary Role was Quality Assurance for the Backend by testing the API endpoints.
 
 ## Cole Morehouse
 
-I have been an integral part of this team. Most of my time has been spent working on the backend.  My most significant contributions have been to the patients, reports, users, and supplemental_materials endpoints. I was heavily involved in the planning and setup for the project, then led the QA team as the project progressed. On the QA team, I assisted in debugging almost all parts of the backend and creating the test suite.
+Most of my time has been spent working on the backend.  My most significant contributions have been to the patients, reports, users, and supplemental_materials endpoints. I was heavily involved in the planning and setup for the project, then led the QA team as the project progressed. On the QA team, I assisted in debugging almost all parts of the backend and creating the test suite.
 
 ## Gabriel Fortuny
 
