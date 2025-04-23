@@ -24,9 +24,8 @@ Patient detail pages are managed through [patients.py](https://github.com/gabrie
 
 To resolve these problems, the team renamed the "View Raw Data" button to "View Files," which better reflected the action users were expected to take. The AI-related interaction button was changed from "Search" to "Ask AI," making its purpose immediately understandable. Dropdown menu behavior was standardized so all actions now follow predictable interaction patterns. Navigation between patient profiles was also refined, ensuring that users no longer needed to minimize their current view to access another patient’s data.
 
-![image](https://github.com/user-attachments/assets/513c3af6-fbd4-4f61-a03d-46ecbb8949a7)
 
-
+![image](https://github.com/user-attachments/assets/96e71ceb-98aa-4656-afad-a3b4c5258e73)
 
 ---
 
@@ -35,7 +34,7 @@ This section of the UI, offers multiple layers of interactive visualizations. Th
 
 The addition of a heatmap overlay and seizure duration visuals was based on clinician feedback, which emphasized the need for more granular and customizable views. These enhancements provide richer, context-sensitive data interpretation while maintaining a clean and intuitive interface.
 
-![](https://i.imgur.com/EFO1aoJ.png)
+![image](https://github.com/user-attachments/assets/365aab7e-f26b-4f8b-be9e-ed6d3c9f04b3)
 
 
 ---
