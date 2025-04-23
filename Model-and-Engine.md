@@ -61,3 +61,5 @@ The Flask app is in charge of completing all API requests that come from either 
 - [`backend/app/routes/chats.py`](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/app/routes/chats.py)
 
 ## Ollama
+
+
