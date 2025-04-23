@@ -38,13 +38,18 @@ The addition of a heatmap overlay and seizure duration visuals was based on clin
 
 ---
 
-### Summary and Ask AI
-This section of the UI allows users to interface with the LLM. LLM output is visible in the summary section, which is where a summary of the pdfs provided for a patient are provided. Additionally, users can ask the LLM questions and receive a response with highlighted points from the original pdf. 
+### Summary
+This section of the UI allows users to interface with the LLM. LLM output is visible in the summary section, which is where a summary of the pdfs provided for a patient are provided. 
 
-![](https://i.imgur.com/LZbbE2v.png)
+![image](https://github.com/user-attachments/assets/8c3af685-2537-47fc-b122-b9cdef5feec8)
 
-![](https://i.imgur.com/5AtLF6L.png)
 
+
+
+---
+### Ask AI
+Users can ask the LLM questions and receive a response with highlighted points from the original pdf. 
+![image](https://github.com/user-attachments/assets/1ca44d7b-5113-4f6d-aad0-6271a4d6b0bc)
 
 ---
 
