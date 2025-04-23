@@ -47,7 +47,6 @@ The LLM incorporates continuous feedback loops to improve its processing accurac
 
 <img width="1052" alt="Screenshot 2025-04-22 at 8 19 21 PM" src="https://github.com/user-attachments/assets/ccd33c6a-59f6-4f94-9f37-55df4b1fe168" />
 
-
 The backend is implemented with three docker container services: a Flask app, PostgreSQL database, and Ollama instance. The Docker engine quickly starts up the services together according to the specification in [`docker-compose.yml`](https://github.com/gabrielfortuny/neuroclinaical/blob/main/docker-compose.yml)
 
 ## Flask
@@ -59,6 +58,35 @@ The Flask app is in charge of completing all API requests that come from either 
 - [`backend/app/routes/reports.py`](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/app/routes/reports.py)
 - [`backend/app/routes/supplemental_materials.py`](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/app/routes/supplemental_materials.py)
 - [`backend/app/routes/chats.py`](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/app/routes/chats.py)
+
+### Report Information Extraction
+
+When a Long-Term Monitoring report is uploaded to the backend, the upload handler passes the file along to multiple parts of the backend for processing:
+
+- Images are extracted from the file to be saved for display
+- Plain text is extracted
+- The LLM processes the plain text, summarizing the important clinical insights
+- The LLM extracts quantitative data for visualization later
+- The quantitative data is validated in case of incorrect formatting
+
+After the processing, data can be sent back to the frontend for its respective views.
+
+### Data Visualization
+
+When the user requests to see data visualizations for a patient:
+
+- The graph generation handler requests the relevant data from the database
+- 8 kinds of graphs are generated
+- The graphs are sent to the frontent as static PNGs for display
+
+### AI Chat
+
+When a search query is entered in the AI Chat view:
+
+- The search handler sends the query to the LLM
+- The LLM processes the query with the context of the report in question
+- The output is validated by the search validator to guard against hallucinations
+- The search results are sent back to the frontend
 
 ## Ollama
 
