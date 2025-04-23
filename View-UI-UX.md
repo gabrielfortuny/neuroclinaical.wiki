@@ -49,6 +49,8 @@ This section of the UI allows users to interface with the LLM. LLM output is vis
 ---
 ### Ask AI
 Users can ask the LLM questions and receive a response with highlighted points from the original pdf. 
+
+
 ![image](https://github.com/user-attachments/assets/1ca44d7b-5113-4f6d-aad0-6271a4d6b0bc)
 
 ---
