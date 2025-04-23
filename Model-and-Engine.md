@@ -92,5 +92,5 @@ When a search query is entered in the AI Chat view:
 
 The Ollama hosts the gemma3:4b model which is used to extract seizure information, drug information, summary, and chat when we query with subsections of the LLM. This returns data to be post-processed before entering the database or frontend. 
 
-https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/ollama/Modelfile
-https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/ollama/entrypoint.sh
+- [Modelfile configures the LLM](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/ollama/Modelfile)
+- [Entrypoint script starts the model when the Ollama container starts](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/ollama/entrypoint.sh)
