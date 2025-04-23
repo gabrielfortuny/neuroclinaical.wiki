@@ -52,7 +52,7 @@ The backend is implemented with three docker container services: a Flask app, Po
 
 ## Flask
 
-The Flask app is in charge of completing all API requests that come from either the iOS or Web frontend clients. The complete OpenAPI documentation for the frontend and backend to communicate can be found in [`/docs/openapi.yaml`](https://github.com/gabrielfortuny/neuroclinaical/blob/main/docs/openapi.yaml). The API endpoints are implemented in the `backend/app/routes` directory:
+The Flask app is in charge of completing all API requests that come from either the iOS or Web frontend clients. The complete OpenAPI documentation for the frontend and backend to communicate can be found in [`docs/openapi.yaml`](https://github.com/gabrielfortuny/neuroclinaical/blob/main/docs/openapi.yaml). The API endpoints are implemented in the `backend/app/routes` directory:
 
 - [`backend/app/routes/users.py`](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/app/routes/users.py)
 - [`backend/app/routes/patients.py`](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/app/routes/patients.py)
