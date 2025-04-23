@@ -61,31 +61,28 @@ The Flask app is in charge of completing all API requests that come from either 
 
 ### Report Information Extraction
 
-When a Long-Term Monitoring report is uploaded to the backend, the upload handler passes the file along to multiple parts of the backend for processing:
+When a Long-Term Monitoring report is uploaded to the backend, the [upload handler](https://github.com/gabrielfortuny/neuroclinaical/blob/539fe9e93f962d9063f22a661f88aa67cbe4c9ff/backend/app/services/data_upload/uploadHandlers.py#L20) passes the file along to multiple parts of the backend for processing:
 
-- Images are extracted from the file to be saved for display
-- Plain text is extracted
-- The LLM processes the plain text, summarizing the important clinical insights
-- The LLM extracts quantitative data for visualization later
-- The quantitative data is validated in case of incorrect formatting
-
-After the processing, data can be sent back to the frontend for its respective views.
+- [Images are extracted from the file to be saved for display](https://github.com/gabrielfortuny/neuroclinaical/blob/539fe9e93f962d9063f22a661f88aa67cbe4c9ff/backend/app/services/data_upload/uploadHandlers.py#L40)
+- [Plain text is extracted](https://github.com/gabrielfortuny/neuroclinaical/blob/539fe9e93f962d9063f22a661f88aa67cbe4c9ff/backend/app/services/data_upload/uploadHandlers.py#L21)
+- [The LLM processes the plain text, summarizing the important clinical insights](https://github.com/gabrielfortuny/neuroclinaical/blob/539fe9e93f962d9063f22a661f88aa67cbe4c9ff/backend/app/services/data_upload/nlpRequestHandler.py#L19)
+- The LLM extracts quantitative [seizure](https://github.com/gabrielfortuny/neuroclinaical/blob/539fe9e93f962d9063f22a661f88aa67cbe4c9ff/backend/app/services/data_upload/nlpRequestHandler.py#L84) and [drug](https://github.com/gabrielfortuny/neuroclinaical/blob/539fe9e93f962d9063f22a661f88aa67cbe4c9ff/backend/app/services/data_upload/nlpRequestHandler.py#L137) data for visualization later
+- [The quantitative data is validated in case of incorrect formatting](https://github.com/gabrielfortuny/neuroclinaical/blob/main/backend/app/services/data_upload/nlpValidationHandlers.py)
 
 ### Data Visualization
 
 When the user requests to see data visualizations for a patient:
 
-- The graph generation handler requests the relevant data from the database
-- 8 kinds of graphs are generated
+- [The graph generation handler requests the relevant data from the database](https://github.com/gabrielfortuny/neuroclinaical/blob/539fe9e93f962d9063f22a661f88aa67cbe4c9ff/backend/app/services/create_graphs/generate_graphs.py#L1334)
+- [8 kinds of graphs are generated](https://github.com/gabrielfortuny/neuroclinaical/blob/539fe9e93f962d9063f22a661f88aa67cbe4c9ff/backend/app/services/create_graphs/generate_graphs.py#L280)
 - The graphs are sent to the frontent as static PNGs for display
 
 ### AI Chat
 
 When a search query is entered in the AI Chat view:
 
-- The search handler sends the query to the LLM
+- [The search handler sends the query to the LLM](https://github.com/gabrielfortuny/neuroclinaical/blob/539fe9e93f962d9063f22a661f88aa67cbe4c9ff/backend/app/services/data_upload/nlpRequestHandler.py#L233)
 - The LLM processes the query with the context of the report in question
-- The output is validated by the search validator to guard against hallucinations
 - The search results are sent back to the frontend
 
 ## Ollama
