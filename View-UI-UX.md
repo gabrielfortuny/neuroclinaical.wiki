@@ -6,7 +6,6 @@ The user interface of NeuroClinAIcal is designed to facilitate intuitive navigat
 
 ![image](https://github.com/user-attachments/assets/ae152991-ad11-4158-9875-6411c9affd23)
 
-[Link To Figma](https://www.figma.com/design/Z1LqcVCo75wMlBu0pIQfxU/Untitled?node-id=0-1&t=bF0MyzzoxxAN6dFD-1)
 
 
 ---
