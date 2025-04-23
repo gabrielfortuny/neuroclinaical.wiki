@@ -24,7 +24,8 @@ Patient detail pages are managed through [patients.py](https://github.com/gabrie
 
 To resolve these problems, the team renamed the "View Raw Data" button to "View Files," which better reflected the action users were expected to take. The AI-related interaction button was changed from "Search" to "Ask AI," making its purpose immediately understandable. Dropdown menu behavior was standardized so all actions now follow predictable interaction patterns. Navigation between patient profiles was also refined, ensuring that users no longer needed to minimize their current view to access another patient’s data.
 
-![](https://i.imgur.com/bWC3QiO.png)
+![image](https://github.com/user-attachments/assets/513c3af6-fbd4-4f61-a03d-46ecbb8949a7)
+
 
 
 ---
