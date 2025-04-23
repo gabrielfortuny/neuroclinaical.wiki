@@ -45,6 +45,9 @@ The LLM incorporates continuous feedback loops to improve its processing accurac
 
 # Model and Engine
 
+<img width="1052" alt="Screenshot 2025-04-22 at 8 19 21 PM" src="https://github.com/user-attachments/assets/ccd33c6a-59f6-4f94-9f37-55df4b1fe168" />
+
+
 The backend is implemented with three docker container services: a Flask app, PostgreSQL database, and Ollama instance. The Docker engine quickly starts up the services together according to the specification in [`docker-compose.yml`](https://github.com/gabrielfortuny/neuroclinaical/blob/main/docker-compose.yml)
 
 ## Flask
