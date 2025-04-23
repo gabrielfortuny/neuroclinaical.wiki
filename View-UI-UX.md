@@ -4,7 +4,7 @@
 ### UI/UX Flow Map
 The user interface of NeuroClinAIcal is designed to facilitate intuitive navigation through patient data and support clinical analysis powered by AI. The typical user journey starts at the Dashboard, a central hub where all patient profiles are listed. From here, users can seamlessly access detailed patient views. These detail pages include functionalities such as uploading clinical reports, browsing visualizations, and interacting with AI modules to derive insights.
 
-![](https://i.imgur.com/gx7WxGC.png)
+![image](https://github.com/user-attachments/assets/ae152991-ad11-4158-9875-6411c9affd23)
 
 [Link To Figma](https://www.figma.com/design/Z1LqcVCo75wMlBu0pIQfxU/Untitled?node-id=0-1&t=bF0MyzzoxxAN6dFD-1)
 
