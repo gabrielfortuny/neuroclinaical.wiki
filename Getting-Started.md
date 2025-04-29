@@ -36,6 +36,7 @@ The project uses Docker Compose to manage multiple services. When you start the 
 To start the containers, simply run:
 
 ```bash
+docker-compose build
 docker-compose up
 ```
 
