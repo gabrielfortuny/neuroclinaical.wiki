@@ -21,6 +21,12 @@ git clone https://github.com/gabrielfortuny/neuroclinaical.git
 cd neuroclinaical
 ```
 
+### Download Custom Fine-Tuned Models
+
+Download GGUF files at: [seizures.gguf](https://drive.google.com/file/d/1G8UKWh588-QmP_-udfSi_0SZjZiUQxZ0/view?usp=drive_link) and [drug.gguf](https://drive.google.com/file/d/1h7GoePkwvmrt-FPZb-FTYYEVa1HzHtWI/view?usp=drive_link)
+
+Drop both of these GGUF files in the project in the directory `neuroclinaical\backend\ollama\models`.
+
 ### Start the Docker Containers
 
 The project uses Docker Compose to manage multiple services. When you start the containers, the following services will be launched:
